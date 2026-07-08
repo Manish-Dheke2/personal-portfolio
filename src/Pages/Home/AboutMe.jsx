@@ -9,15 +9,10 @@ export default function AboutMe() {
           <p className="section--title">About</p>
           <h1 className="skills-section--heading">About Me</h1>
           <p className="hero--section-description">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
-            officiis sit debitis omnis harum sed veniam quasi dicta accusamus
-            recusandae? Voluptatem, reprehenderit alias? Eligendi aperiam
-            tempora numquam sint odit optio.
+            I’m a passionate Full Stack Laravel Developer focused on creating efficient, scalable, and user-friendly web applications. I enjoy solving complex problems, building reliable backend systems, and continuously learning new technologies to deliver better digital experiences.
           </p>
           <p className="hero--section-description">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
-            officiis sit debitis omnis harum sed veniam quasi dicta accusamus
-            recusandae?
+            With a strong foundation in Laravel, JavaScript, and modern frontend frameworks, I specialize in developing secure and high-performance applications. I thrive in collaborative environments and am committed to writing clean, maintainable code that meets both user needs and business goals.
           </p>
         </div>
       </div>

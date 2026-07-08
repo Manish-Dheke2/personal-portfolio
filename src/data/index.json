@@ -28,24 +28,30 @@
   "portfolio": [
     {
       "id": "1",
-      "src": "./img/placeholder-image.png",
-      "title": "Ahuse",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
-      "link": "View In Github"
+      "src": "./img/library-mgmt-api.png",
+      "title": "Laravel Library Management API",
+      "description": "A RESTful API built with Laravel for managing a library system, featuring authentication, role-based access control, and CRUD operations for books, authors, members, and loans.",
+      "link": "View In Github",
+      "url": "https://github.com/Manish-Dheke2/laravel-library-management-api",
+      "demoLink": "View Demo"
     },
     {
       "id": "2",
-      "src": "./img/placeholder-image-1.png",
-      "title": "App Dashboard",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
-      "link": "View In Github"
+      "src": "./img/e-commerce-1.png",
+      "title": "Laravel E-commerce Website",
+      "description": "A full-stack e-commerce platform built with Laravel featuring authentication, product management, shopping cart, order management, and an admin dashboard.",
+      "link": "View In Github",
+      "url": "https://github.com/Manish-Dheke2/laravel-ecommerce",
+      "demoLink": "View Demo"
     },
     {
       "id": "3",
-      "src": "./img/placeholder-image-2.png",
-      "title": "Easy Rentn",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspenmdisse varius eim in eros elementum tristique",
-      "link": "View In Github"
+      "src": "./img/placeholder-image-2.png",  
+      "title": "Laravel Saas Application",
+      "description": "A scalable SaaS application built with Laravel, featuring multi-tenancy, user management, and integration with third-party services.",
+      "link": "View In Github",
+      "url": "https://github.com/Manish-Dheke2/laravel-saas-project",
+      "demoLink": "View Demo"
     }
   ],
   "testimonial": [
